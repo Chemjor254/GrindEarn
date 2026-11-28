@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrindEarn | Earn While You Explore</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: white;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #20324b;
+        }
+
+        .logo {
+            color: #f5bd45;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #f5bd45;
+        }
+
+        .hero p {
+            color: #b7c4d8;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 32px;
+            background: #f5bd45;
+            color: #071426;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .features {
+            padding: 40px 8% 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #10243e;
+            padding: 30px;
+            border-radius: 14px;
+            border: 1px solid #263d59;
+        }
+
+        .card h3 {
+            color: #f5bd45;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #b7c4d8;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #9aabc1;
+            border-top: 1px solid #20324b;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GrindEarn.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Turn Your Time Into <span>Rewards.</span></h1>
+
+    <p>
+        Welcome to GrindEarn. Discover online activities,
+        complete tasks and explore digital earning opportunities.
+    </p>
+
+    <a href="#features" class="btn">Explore GrindEarn</a>
+</section>
+
+<section class="features" id="features">
+
+    <div class="card">
+        <h3>▶️ Watch & Earn</h3>
+        <p>Explore eligible video activities and earn rewards.</p>
+    </div>
+
+    <div class="card">
+        <h3>✓ Complete Tasks</h3>
+        <p>Discover simple online tasks and opportunities.</p>
+    </div>
+
+    <div class="card">
+        <h3>💰 Track Earnings</h3>
+        <p>Keep track of your rewards and account activity.</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 M-Pesa</h3>
+        <p>Our planned payment system will support M-Pesa withdrawals.</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 GrindEarn. All rights reserved.
+</footer>
+
+</body>
+</html>
